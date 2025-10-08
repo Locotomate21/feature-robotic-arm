@@ -22,8 +22,11 @@ Este proyecto implementa un **brazo robótico virtual controlado en tiempo real 
 - Pillow
 - NumPy
 
-## 📦 Instalación
-1. Clona este repositorio:
-   ```bash
-   git clone https://github.com/tuusuario/robotic-arm-gestures.git
-   cd robotic-arm-gestures
+## 🖥️ How to Run
+```bash
+git clone https://github.com/tu-usuario/gesture_interactions.git
+cd gesture_interactions
+python -m venv venv
+source venv/Scripts/activate   # or venv\Scripts\activate on Windows
+pip install -r requirements.txt
+python gesture_interactions.py
