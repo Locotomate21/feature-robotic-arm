@@ -1,26 +1,19 @@
-# 🦾 Simulador de Brazo Robótico con Control por Gestos
+# 🎮 Gesture Interactions
 
-Este proyecto implementa un **brazo robótico virtual controlado en tiempo real con gestos de la mano**, utilizando **MediaPipe** para la detección y **OpenCV** + **Tkinter** para la visualización interactiva.
+This project allows users to interact with their computer using **hand gestures** captured by a camera, built with **Python**, **OpenCV**, and **MediaPipe**.
 
-## 🚀 Funcionalidades
-- Detección de mano en tiempo real con **MediaPipe Hands**.
-- Control del brazo robótico:
-  - ✋ Mano abierta → mover rápido.
-  - 🤏 Pinza (dedos juntos) → cerrar la garra.
-  - 👋 Moviendo la mano → dirigir el brazo.
-- Manipulación de objetos:
-  - 📦 Caja, ⚽ Esfera, 🥫 Cilindro.
-  - Posibilidad de agarrar y soltar dentro de zonas específicas.
-- Zonas de ensamblaje con progreso visual.
-- Panel de estadísticas en tiempo real (ángulos, estado de pinza, progreso).
+## 🚀 Features
+- Real-time hand tracking
+- Gesture-based control (e.g., open hand, closed fist)
+- Simple Tkinter interface
+- Works with external or laptop camera
 
-## 🛠️ Tecnologías utilizadas
-- Python 3.11+
+## 🧠 Technologies
+- Python 3.10
 - OpenCV
 - MediaPipe
-- Tkinter
-- Pillow
 - NumPy
+- Pillow
 
 ## 🖥️ How to Run
 ```bash
